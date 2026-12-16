@@ -259,7 +259,7 @@ app.post('/api/bookings', async (req, res) => {
     const duration = hours !== undefined ? Number(hours) : 2;
     const startHour = parseInt(timeSlot.split(':')[0], 10);
 
-    if (startHour % 2 !== 0) {
+    if (Number.isNaN(startHour) || startHour < 0 || startHour > 22 || startHour % 2 !== 0) {
       return res.status(400).json({
         error: 'Bookings must start on even hours only (e.g., 00:00, 02:00, 04:00...).',
       });
@@ -268,6 +268,12 @@ app.post('/api/bookings', async (req, res) => {
     if (![2, 4, 6, 8].includes(duration)) {
       return res.status(400).json({
         error: 'Booking duration must be 2, 4, 6, or 8 hours only.',
+      });
+    }
+
+    if (startHour + duration > 24) {
+      return res.status(400).json({
+        error: `Booking exceeds end of day (24:00). For ${duration} hrs, latest start time is ${String(24 - duration).padStart(2, '0')}:00.`,
       });
     }
 
@@ -290,14 +296,14 @@ app.post('/api/bookings', async (req, res) => {
 
     const requestedHours = [];
     for (let i = 0; i < duration; i++) {
-      requestedHours.push((startHour + i) % 24);
+      requestedHours.push(startHour + i);
     }
 
     for (const existing of existingBookings) {
       const existingStart = parseInt(existing.timeSlot.split(':')[0], 10);
       const existingDuration = existing.hours || 2;
       for (let j = 0; j < existingDuration; j++) {
-        const bookedHour = (existingStart + j) % 24;
+        const bookedHour = existingStart + j;
         if (requestedHours.includes(bookedHour)) {
           return res.status(409).json({
             error: `Sorry, this time slot (${timeSlot} for ${duration} hrs) overlaps with an existing booking! Please choose another time.`,
