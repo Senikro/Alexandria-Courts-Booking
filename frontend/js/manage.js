@@ -19,7 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const bookingsBody = document.getElementById('admin-bookings-body');
 
   let editingId = null;
-  let courtsCache = [];
 
   function showAlert(msg, isSuccess = true) {
     alertBox.className = `alert-box ${isSuccess ? 'alert-success' : 'alert-error'}`;
@@ -30,9 +29,8 @@ document.addEventListener('DOMContentLoaded', () => {
   async function loadAllCourts() {
     const res = await fetch(`${API_BASE}/courts`);
     const courts = await res.json();
-    courtsCache = Array.isArray(courts) ? courts : [];
 
-    courtsBody.innerHTML = courtsCache
+    courtsBody.innerHTML = courts
       .map(
         (c) => `
       <tr>
@@ -42,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <td>${c.type}</td>
         <td>${c.pricePerHour} EGP</td>
         <td>
-          <button class="btn-outline" style="padding:6px 12px; font-size:0.8rem;" onclick="startEditById('${c._id}')">Edit</button>
+          <button class="btn-outline" style="padding:6px 12px; font-size:0.8rem;" onclick='startEdit(${JSON.stringify(c)})'>Edit</button>
           <button class="btn-danger" style="padding:6px 12px; font-size:0.8rem; margin-left:6px;" onclick="deleteCourt('${c._id}')">Delete</button>
         </td>
       </tr>
@@ -97,15 +95,6 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (err) {
       showAlert(`❌ ${err.message}`, false);
     }
-  };
-
-  window.startEditById = (id) => {
-    const court = courtsCache.find((item) => String(item._id) === String(id));
-    if (!court) {
-      showAlert('❌ Could not find court data to edit.', false);
-      return;
-    }
-    window.startEdit(court);
   };
 
   window.startEdit = (court) => {
