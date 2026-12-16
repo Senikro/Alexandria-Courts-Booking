@@ -1,0 +1,265 @@
+court 1 : {
+
+name: porto sports 
+
+address: السيوف قبلي (تشمل عزبة درباله ) , قسم ثان المنتزه , محافظة الإسكندرية 
+
+type: خماسي
+
+pricePerHour: 260
+
+google_Maps_Url: https://maps.app.goo.gl/gaM14PcL3n5jzFkP6
+
+rating: 4.0
+
+amenities: 
+
+0: kids friendly 
+1: free wifi
+2: cafe available
+3: parking
+ 
+}
+
+court 2 : {
+
+name: mla3eb el 7arifa
+
+address: شارع 30، بجوار مستشفى النيل، محافظة الإسكندرية
+
+type: خماسي 
+
+pricePerHour: 250
+
+google_Maps_Url: https://maps.app.goo.gl/yDU5XTKWiqHPwkjo9
+
+rating: 4.3
+
+amenities: 
+
+0:upgraded fields
+
+1:good lighting 
+
+2:free balls  
+
+}
+
+court 3 : {
+
+name: liverpool
+
+address: شارع مصطفي كامل امام البحريه , قدام مسجد الشامي
+
+type: خماسي
+
+pricePerHour: 275
+
+google_Maps_Url: https://goo.gl/maps/bK8XJfm3wDZcM9cR8?g_st=ac
+
+rating: 3.0
+
+amenities: 
+
+0:parking 
+
+1: hyper market 
+ 
+2: good lighting 
+ 
+}
+
+court 4 : {
+
+name: alex sport
+
+address: شارع مصطفي كامل السيوف امام كارفور سيتي لايت
+
+type: خماسي
+
+pricePerHour: 210
+
+google_Maps_Url: https://maps.app.goo.gl/oQDzenLjcLh4afry9
+
+rating: 4.1
+
+amenities: 
+
+0:parking 
+
+1: koshk available 
+ 
+ 
+}
+
+court 5 : {
+
+name: setia
+
+address:  رمضان محمد عوض، عزبة سعد امام كليه الحاسبات ، قسم سيدى جابر، محافظة الإسكندرية 
+
+type: خماسي و سباعي 
+
+pricePerHour:320 
+google_Maps_Url: https://maps.app.goo.gl/MWecQwM71DjWNKCJ7
+
+rating: 3.8
+
+amenities: 
+
+0: parking 
+
+1: cafe 
+
+2: changing room  
+}
+
+
+court 6 : {
+
+name: juventus 
+
+address: كوبري العماروة قبل قسم منتزة تالت، شارع القاسم، محافظة الإسكندرية
+
+type: خماسي و سباعي
+
+pricePerHour: 300 
+
+google_Maps_Url: https://maps.app.goo.gl/3mU8rUBdCjZ1N3QH8
+
+rating: 4.2
+
+amenities: 
+
+0: parking 
+
+1:cafe 
+ 
+2: rest room
+ 
+3: premium fields 
+
+4: good lighting 
+ 
+}
+
+court 7 : {
+
+name: Club of Rome
+
+address: السيوف قبلي (تشمل عزبة درباله، قسم ثان المنتزة، محافظة الإسكندرية )
+
+type: خماسي
+
+pricePerHour:250
+
+google_Maps_Url:https://maps.app.goo.gl/Vaiv4J8gBze2QjAYA 
+
+rating:4.1
+
+amenities: 
+
+1:RestRoom 
+
+2:High Quality
+ 
+}
+
+court 8 : {
+
+name:Green Plaza Sports Complex
+
+address: Mall, Green Plaza , عزبة النزهة، قسم سيدى جابر، محافظة الإسكندرية 
+
+type: خماسي و سباعي
+
+pricePerHour: 350
+
+google_Maps_Url: https://maps.app.goo.gl/8XoqUpLUEWJ6YaUMA
+
+rating:4.1
+
+amenities: 
+
+1:Cafe 
+2:Opened 24/7
+3:Parking
+ 
+}
+
+court 9 : {
+
+name: Maracana Academy
+
+address: (ملعب الماراكانا, شارع القاسم، السيوف قبلي (تشمل عزبة درباله، ثالث المنتزه، محافظة الإسكندرية 
+
+type:  خماسي
+
+pricePerHour: 250
+
+google_Maps_Url: https://maps.app.goo.gl/zm56SzUPA81DSfhL9
+
+rating:4.1
+
+amenities: 
+
+1:Low Price	
+2:Monthly Events
+3:Opened 24/7
+ 
+}
+
+court 10 : {
+
+name: Sidi Bishr Sports Club Stadium
+
+address: بجوار الليبي كافيه، شارع محمد نجيب، متفرع من العيسوي، سيدي بشر بحري
+
+type: خماسي
+
+pricePerHour:230
+
+google_Maps_Url:https://maps.app.goo.gl/VXtTQfLf8jCNBwah8
+
+rating: 3.9
+
+amenities: 
+
+1:Low Price
+2:High Quality 
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

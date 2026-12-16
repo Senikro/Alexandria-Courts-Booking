@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padel Courts — AlexPitch Alexandria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">⚽ AlexPitch</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="football.html">Football Courts</a></li>
+        <li><a href="padel.html" class="active">Padel Courts</a></li>
+        <li><a href="manage.html">Manage</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn">☀️ Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Panoramic & Championship Courts</span>
+        <h2>Alexandria Padel Courts</h2>
+        <p>Browse top-rated indoor and outdoor padel clubs across Abis, Khurshid, and Moharam Bek.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill active" data-area="">All Areas</button>
+          <button class="filter-pill" data-area="Abis">Abis</button>
+          <button class="filter-pill" data-area="Khurshid">Khurshid</button>
+          <button class="filter-pill" data-area="Moharam Bek">Moharam Bek</button>
+          <button class="filter-pill" data-area="Al-Raml">Al-Raml</button>
+        </div>
+        <div>
+          <input type="text" id="search-input" class="form-control" placeholder="Search padel club..." style="width:230px;" />
+        </div>
+      </div>
+
+      <div id="courts-list" data-sport="padel" class="courts-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom">© 2026 AlexPitch Alexandria. All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/listing.js"></script>
+</body>
+</html>

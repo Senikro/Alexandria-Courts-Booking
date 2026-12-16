@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Bookings — AlexPitch Alexandria</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .bookings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 24px;
+    }
+    .booking-item-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .status-confirmed {
+      background: rgba(16, 185, 129, 0.16);
+      color: #10b981;
+      border: 1px solid #10b981;
+    }
+    .status-cancelled {
+      background: rgba(220, 38, 38, 0.16);
+      color: #ef4444;
+      border: 1px solid #ef4444;
+    }
+    /* Modal Styles */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 16px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-card {
+      background: var(--bg-card);
+      border: 1px solid var(--accent-gold);
+      border-radius: 20px;
+      padding: 28px;
+      width: 100%;
+      max-width: 440px;
+      box-shadow: var(--shadow);
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">⚽ AlexPitch</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="football.html">Football Courts</a></li>
+        <li><a href="padel.html">Padel Courts</a></li>
+        <li><a href="my-bookings.html" class="active">My Bookings</a></li>
+        <li><a href="manage.html">Manage</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn">☀️ Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Player Reservations</span>
+        <h2>My Bookings</h2>
+        <p>Track your upcoming matches or cancel a reservation if your team plans change.</p>
+      </div>
+
+      <div id="my-bookings-alert" class="alert-box" style="margin-bottom:24px;"></div>
+      <div id="my-bookings-list" class="bookings-grid">
+        <p>Loading your bookings...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mandatory Cancellation Reason Modal -->
+  <div id="cancel-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 style="margin-bottom:8px;">Cancel Reservation</h3>
+      <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:18px;">
+        Please select a reason for cancelling this booking. This field is required.
+      </p>
+      <form id="cancel-reason-form">
+        <div class="form-group">
+          <label for="cancel-reason-select">Cancellation Reason *</label>
+          <select id="cancel-reason-select" class="form-control" required>
+            <option value="">-- Choose a reason --</option>
+            <option value="Team schedule changed">Team schedule changed (تغيير ميعاد الفريق)</option>
+            <option value="Booked another court or time">Booked another court or time (حجزت ملعب أو وقت آخر)</option>
+            <option value="Personal / Emergency circumstances">Personal / Emergency circumstances (ظروف طارئة)</option>
+            <option value="Bad weather conditions">Bad weather conditions (سوء الأحوال الجوية)</option>
+            <option value="Other">Other reason (سبب آخر)</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="other-reason-group" style="display:none;">
+          <label for="other-reason-text">Specify Reason *</label>
+          <input type="text" id="other-reason-text" class="form-control" placeholder="Write your cancellation reason..." />
+        </div>
+
+        <div style="display:flex; gap:12px; margin-top:18px;">
+          <button type="submit" class="btn-danger" style="flex:1; padding:11px;">Confirm Cancellation</button>
+          <button type="button" id="close-modal-btn" class="btn-outline" style="flex:1;">Keep Booking</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bottom">© 2026 AlexPitch Alexandria. All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/my-bookings.js"></script>
+</body>
+</html>

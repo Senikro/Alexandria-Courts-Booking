@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Courts — AlexPitch Alexandria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">⚽ AlexPitch</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="football.html" class="active">Football Courts</a></li>
+        <li><a href="padel.html">Padel Courts</a></li>
+        <li><a href="manage.html">Manage</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn">☀️ Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">5v5 & 7v7 Turf Pitches</span>
+        <h2>Alexandria Football Courts</h2>
+        <p>Filter by neighborhood or pitch size and reserve your next match online.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill active" data-area="">All Areas</button>
+          <button class="filter-pill" data-area="Al-Soyouf">Al-Soyouf</button>
+          <button class="filter-pill" data-area="Sidi Beshr">Sidi Beshr</button>
+          <button class="filter-pill" data-area="Smouha">Smouha</button>
+          <button class="filter-pill" data-area="Montazah">Montazah</button>
+          <button class="filter-pill" data-area="Al-Raml">Al-Raml</button>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <select id="type-filter" class="form-control" style="width:160px;">
+            <option value="">All Pitch Types</option>
+            <option value="5v5">5v5 (خماسي)</option>
+            <option value="7v7">7v7 (سباعي)</option>
+          </select>
+          <input type="text" id="search-input" class="form-control" placeholder="Search pitch name..." style="width:210px;" />
+        </div>
+      </div>
+
+      <div id="courts-list" data-sport="football" class="courts-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom">© 2026 AlexPitch Alexandria. All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/listing.js"></script>
+</body>
+</html>

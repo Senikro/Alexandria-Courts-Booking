@@ -1,0 +1,221 @@
+court 1 : {
+
+name: Padel Park
+
+address:  أبيس، محرم بك , بجانب مستشفي ايليت ، محافظة الإسكندرية 
+
+type: Padel
+
+pricePerHour: 550
+
+google_Maps_Url: https://maps.app.goo.gl/g9aiqSRZ4zVS2bdu7
+
+rating:4.7
+
+amenities: 
+
+1:Clean Courts	 
+2:Weekly Competitons
+ 
+}
+
+court 2 : {
+
+name: Padel square
+
+address: يمين اول شارع بعد كوبري ابيس, امام مدرسة الحرية, محافظة الإسكندرية 
+
+type: Padel
+
+pricePerHour:450
+
+google_Maps_Url: https://maps.app.goo.gl/Us1qTGc7A5dYUmS49
+
+rating: 4.4
+
+amenities: 
+1:Cafe	
+2:Free Wi-Fi
+3:Events
+ 
+}
+
+court 3 : {
+
+name:Padelbox 
+
+address: طريق الأسكندريه الزراعي، أبيس، تانى الرمل، محافظة الإسكندرية 
+
+type:Padel
+
+pricePerHour:400
+
+google_Maps_Url: https://maps.app.goo.gl/tVx95qU46b6koeWs5
+
+rating: 4.5
+
+amenities: 
+1:High Rating
+2:Opened 24/7
+3:Nice Staff
+ 
+}
+
+court 4 : {
+
+name: SR Padel Alexandria
+
+address: Near FOC Factory Of Champions, Agriculture Rd Khurshid, Alexandria Governorate 21515
+
+type:Padel 
+
+pricePerHour:380
+
+google_Maps_Url: https://maps.app.goo.gl/bBiumiDV4Ww9yQKH8
+
+rating: 4.3
+
+amenities: 
+
+1:Weekly Competitions 
+2:Free Wi-Fi
+ 
+}
+
+court 5 : {
+
+name: WePadel Complex
+
+address: محور المحموديه , زعربانة والحمام، تانى الرمل، محافظة الإسكندرية 
+
+type: Padel
+
+pricePerHour:380
+
+google_Maps_Url: https://maps.app.goo.gl/54Q553SsiAMrhxDQ9
+
+rating: 4.4
+
+amenities: 
+1:low Price
+2:Opened 24/7 
+3: 
+ 
+}
+
+court 6 : {
+
+name:Padel Spot
+
+address:الاسكندريه , الطريق الزراعي , بجانب جولد جيم
+
+type:Padel
+
+pricePerHour:400
+
+google_Maps_Url:https://maps.app.goo.gl/E3mTDHxLgJ15nEjn9
+
+rating:4.5
+
+amenities: 
+
+1:High Rating 
+2:High Quality
+3:Upgraded Courts
+ 
+}
+
+
+court 7 : {
+
+name:Smash Zone Padel Egypt 
+
+address: اسفل كوبري ابيس 6 طريق الأسكندريه الزراعي , محافظة الإسكندرية
+
+type:Padel
+
+pricePerHour:440
+
+google_Maps_Url: https://maps.app.goo.gl/3v3xwQ9qtXMiUb1U6
+
+rating: 3.8
+
+amenities: 
+
+1:Parking	 
+2:Restroom
+3: 
+ 
+}
+
+court 8 : {
+
+name:The Hit padel
+
+address: طريق الأسكندريه الزراعي، خورشيد القبلية، تانى الرمل، محافظة الإسكندرية 
+
+type: Padel
+
+pricePerHour:500
+
+google_Maps_Url:https://maps.app.goo.gl/pSjwbcy8WagEqxK17
+
+rating:4.6
+
+amenities: 
+
+1:Parking 
+2:RestRoom
+3:Free Wi-Fi
+ 
+}
+
+
+court 9 : {
+
+name: Viva Padel Egypt
+
+address:اسفل كوبري ابيس , محافظة الاسكندرية
+
+type:Padel
+
+pricePerHour:550
+
+google_Maps_Url:https://maps.app.goo.gl/i3q59XGAJqxs2rmT9
+
+rating:4.4
+
+amenities: 
+
+1:High Quality 
+2:Monthly Events
+3:Free Wi-Fi
+ 
+}
+
+
+court 10 : {
+
+name: The Arc Hub
+
+address:  امام سموحة الجديده عزبة ابو ملك, الطريق الدائري ، خورشيد القبلية، تانى الرمل، محافظة الإسكندرية 
+
+type: padel
+
+pricePerHour: 600
+
+google_Maps_Url: https://maps.app.goo.gl/nNKYAmFd7Pgm6c2q9
+
+rating: 4.3
+
+amenities: 
+
+0:free wifi
+
+1:parking 
+ 
+2:premium courts and rackets
+ 
+3: locker and changing room
+ 
+}

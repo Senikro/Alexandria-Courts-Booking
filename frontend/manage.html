@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Courts & Bookings — AlexPitch</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">⚽ AlexPitch</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="football.html">Football Courts</a></li>
+        <li><a href="padel.html">Padel Courts</a></li>
+        <li><a href="manage.html" class="active">Manage</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn">☀️ Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Admin CRUD Panel</span>
+        <h2>Manage Courts & Reservations</h2>
+        <p>Add new venues, update hourly pricing, remove courts, and monitor or delete live player bookings.</p>
+      </div>
+
+      <div class="admin-form-card">
+        <h3 id="form-title" style="margin-bottom:18px;">Add New Court</h3>
+        <form id="court-form">
+          <div class="two-col-grid" style="gap:16px;">
+            <div class="form-group">
+              <label>Court Name</label>
+              <input type="text" id="name" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label>Sport</label>
+              <select id="sport" class="form-control" required>
+                <option value="football">Football</option>
+                <option value="padel">Padel</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Area (Neighborhood)</label>
+              <input type="text" id="area" class="form-control" placeholder="e.g. Smouha, Abis, Al-Soyouf" required />
+            </div>
+            <div class="form-group">
+              <label>Type</label>
+              <input type="text" id="type" class="form-control" placeholder="e.g. 5v5, 5v5 & 7v7, Padel" required />
+            </div>
+            <div class="form-group">
+              <label>Price Per Hour (EGP)</label>
+              <input type="number" id="pricePerHour" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label>Google Maps URL</label>
+              <input type="url" id="googleMapsUrl" class="form-control" placeholder="https://maps.app.goo.gl/..." />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Full Address</label>
+            <input type="text" id="address" class="form-control" required />
+          </div>
+          <div class="two-col-grid" style="gap:16px;">
+            <div class="form-group">
+              <label>Amenities (comma-separated)</label>
+              <input type="text" id="amenities" class="form-control" placeholder="Parking, Cafe, Free Wi-Fi" />
+            </div>
+            <div class="form-group">
+              <label>Image Paths (comma-separated)</label>
+              <input type="text" id="images" class="form-control" value="/football_images/court1.1.jpg" required />
+            </div>
+          </div>
+          <div style="display:flex; gap:12px;">
+            <button type="submit" id="submit-court-btn" class="btn-primary">Save Court</button>
+            <button type="button" id="cancel-edit-btn" class="btn-outline" style="display:none;">Cancel Edit</button>
+          </div>
+          <div id="admin-alert" class="alert-box"></div>
+        </form>
+      </div>
+
+      <h3 style="margin-top:48px;">All Courts (Database)</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Sport</th>
+              <th>Area</th>
+              <th>Type</th>
+              <th>Price/Hr</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-courts-body"></tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-top:48px;">Recent Bookings</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Player Name</th>
+              <th>Phone</th>
+              <th>Court</th>
+              <th>Format</th>
+              <th>Date</th>
+              <th>Time Slot</th>
+              <th>Duration</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="admin-bookings-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom">© 2026 AlexPitch Alexandria. All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/manage.js"></script>
+</body>
+</html>
