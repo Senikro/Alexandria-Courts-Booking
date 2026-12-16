@@ -74,6 +74,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function populateTimeSlots() {
     const selectedDate = dateInput.value;
     const selectedPitch = pitchTypeSelect.value;
+    const selectedDuration = Number(hoursSelect.value) || 2;
     const now = new Date();
     const isToday = selectedDate === getTodayLocalString();
     const currentHour = now.getHours();
@@ -91,7 +92,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const start = parseInt(b.timeSlot.split(':')[0], 10);
         const dur = b.hours || 2;
         for (let i = 0; i < dur; i++) {
-          bookedHours.add((start + i) % 24);
+          bookedHours.add(start + i);
         }
       }
     });
@@ -102,7 +103,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     for (let h = 0; h < 24; h += 2) {
       const slotValue = `${String(h).padStart(2, '0')}:00`;
       const isPastHour = isToday && h <= currentHour;
-      const isBooked = bookedHours.has(h) || bookedHours.has((h + 1) % 24);
+      const exceedsDay = h + selectedDuration > 24;
+
+      let overlapsBooked = false;
+      for (let i = 0; i < selectedDuration; i++) {
+        if (bookedHours.has(h + i)) {
+          overlapsBooked = true;
+          break;
+        }
+      }
 
       const option = document.createElement('option');
       option.value = slotValue;
@@ -110,7 +119,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (isPastHour) {
         option.disabled = true;
         option.textContent = `${formatHourLabel(h)} — Passed`;
-      } else if (isBooked) {
+      } else if (exceedsDay) {
+        option.disabled = true;
+        option.textContent = `${formatHourLabel(h)} — Exceeds ${selectedDuration}h limit`;
+      } else if (overlapsBooked) {
         option.disabled = true;
         option.textContent = `${formatHourLabel(h)} — Booked ❌`;
       } else {
@@ -129,7 +141,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       noOpt.value = '';
       noOpt.disabled = true;
       noOpt.selected = true;
-      noOpt.textContent = 'No available slots left for this date';
+      noOpt.textContent = 'No available slots left for this date/duration';
       timeSlotSelect.appendChild(noOpt);
     }
   }
@@ -217,7 +229,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     updatePriceDisplay();
   });
 
-  hoursSelect.addEventListener('change', updatePriceDisplay);
+  hoursSelect.addEventListener('change', () => {
+    populateTimeSlots();
+    updatePriceDisplay();
+  });
 
   const bookingForm = document.getElementById('booking-form');
   const alertBox = document.getElementById('booking-alert');
